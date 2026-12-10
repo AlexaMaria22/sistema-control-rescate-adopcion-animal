@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI Kit | Rescate y Adopción Animal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="container">
+    <h1>UI Kit de Rescate y Adopción Animal</h1>
+    <p>Catálogo de componentes. Los botones son ejemplos visuales.</p>
+  </header>
+
+  <main class="container demo-grid">
+    <section class="panel">
+      <h2>Botones</h2>
+      <div class="component-row">
+        <button type="button" class="btn btn--primary">Registrar rescate</button>
+        <button type="button" class="btn btn--secondary">Cancelar</button>
+        <button type="button" class="btn btn--danger">Eliminar caso</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Campos de formulario</h2>
+      <div class="field">
+        <label for="animal-name">Nombre del animal</label>
+        <input id="animal-name" name="animal-name" type="text">
+      </div>
+      <div class="field">
+        <label for="species">Especie</label>
+        <select id="species" name="species">
+          <option value="">Selecciona una especie</option>
+          <option value="perro">Perro</option>
+          <option value="gato">Gato</option>
+          <option value="fauna-silvestre">Fauna silvestre</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Tarjeta de animal</h2>
+      <article class="animal-card">
+        <h3>Luna</h3>
+        <p><strong>Especie:</strong> perro</p>
+        <p><strong>Estado:</strong> en recuperación</p>
+        <span class="badge badge--medium">Urgencia: media</span>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Etiquetas de urgencia</h2>
+      <div class="component-row">
+        <span class="badge badge--high">Urgencia: alta</span>
+        <span class="badge badge--medium">Urgencia: media</span>
+        <span class="badge badge--low">Urgencia: baja</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
