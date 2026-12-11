@@ -1,4 +1,4 @@
-/*Variables, modelo de cajas y distribución
+/*Variables, modelo de cajas y distribución*/
 
 :root {
   --primary: #1d4ed8;
@@ -70,8 +70,7 @@ body {
   }
 }
 
-/*Botones y campos de formulario
-
+/*Botones y campos de formulario */
 .btn {
   min-height: 2.75rem;
   padding: 0.625rem 1rem;
@@ -130,8 +129,7 @@ body {
   color: var(--primary);
 }
 
-/*Tarjeta y etiquetas de urgencia
-
+/*Tarjeta y etiquetas de urgencia */
 .animal-card {
   max-width: 28rem;
   padding: var(--space);
