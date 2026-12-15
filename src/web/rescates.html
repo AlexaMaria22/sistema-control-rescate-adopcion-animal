@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Casos registrados | Sistema de Rescate Animal</title>
+    <title>Rescates | Sistema de Rescate y Adopción Animal</title>
+    <link rel="stylesheet" href="../../ui-kit/style.css">
+    <link rel="stylesheet" href="../../ui-kit/layout.css">
 </head>
 
 <body>
@@ -26,7 +27,8 @@
     </header>
 
     <nav aria-label="Navegación principal">
-        <ul>
+        <ul class="app-nav">
+
             <li>
                 <a href="index.html">Inicio</a>
             </li>
@@ -40,10 +42,10 @@
                     Casos registrados
                 </a>
             </li>
-        </ul>
+         </ul>
     </nav>
 
-    <main id="contenido">
+    <main id="contenido" class="app-shell">
 
         <section aria-labelledby="listado-titulo">
             <h2 id="listado-titulo">Listado de rescates</h2>
@@ -56,7 +58,7 @@
                     utilizados para demostrar la estructura de la tabla.
                 </p>
 
-                <table>
+                <table class="rescue-table">
                     <caption>
                         Casos de rescate registrados en el sistema
                     </caption>
