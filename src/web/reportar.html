@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Reportar rescate | Sistema de Rescate Animal</title>
+    <title>Rescates | Sistema de Rescate y Adopción Animal</title>
+    <link rel="stylesheet" href="../../ui-kit/style.css">
+    <link rel="stylesheet" href="../../ui-kit/layout.css">
 </head>
 
 <body>
@@ -43,8 +44,7 @@
         </ul>
     </nav>
 
-    <main id="contenido">
-
+    <main id="contenido" class="app-shell">
         <section aria-labelledby="formulario-titulo">
             <h2 id="formulario-titulo">Formulario de nuevo rescate</h2>
 
@@ -56,42 +56,25 @@
                     completados antes de enviar el formulario.
                 </p>
 
-                <form action="#" method="post">
+                <form action="#" method="post" class="case-form">
 
-                    <p>
-                        <label for="titulo">
-                            Título del caso o nombre provisional:
-                        </label>
-                    </p>
+                <div class="report-grid">
+  <div>
+    <label for="titulo">Título del caso o nombre provisional:</label>
+    <input class="app-control" type="text" id="titulo"
+           name="titulo" maxlength="100" required>
+  </div>
 
-                    <p>
-                        <input
-                            type="text"
-                            id="titulo"
-                            name="titulo"
-                            maxlength="100"
-                            required
-                        >
-                    </p>
-
-                    <p>
-                        <label for="categoria">Categoría del animal:</label>
-                    </p>
-
-                    <p>
-                        <select id="categoria" name="categoria" required>
-                            <option value="">
-                                Seleccione una categoría
-                            </option>
-
-                            <option value="perro">Perro</option>
-                            <option value="gato">Gato</option>
-
-                            <option value="fauna-silvestre">
-                                Fauna silvestre
-                            </option>
-                        </select>
-                    </p>
+  <div>
+    <label for="categoria">Categoría del animal:</label>
+    <select class="app-control" id="categoria" name="categoria" required>
+      <option value="">Seleccione una categoría</option>
+      <option value="perro">Perro</option>
+      <option value="gato">Gato</option>
+      <option value="fauna-silvestre">Fauna silvestre</option>
+    </select>
+  </div>
+</div>
 
                     <fieldset>
                         <legend>Nivel de urgencia médica</legend>
@@ -138,7 +121,7 @@
                     </p>
 
                     <p>
-                        <textarea
+                       <textarea class="app-control"
                             id="descripcion"
                             name="descripcion"
                             rows="8"
